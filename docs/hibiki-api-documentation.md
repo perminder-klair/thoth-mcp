@@ -1,6 +1,6 @@
-# Thoth API Documentation
+# Hibiki API Documentation
 
-Complete reference for all Thoth API endpoints
+Complete reference for all Hibiki API endpoints
 
 ## Authentication
 
@@ -13,7 +13,7 @@ X-API-Key: your_api_key_here
 ## Base URL
 
 ```
-https://www.usethoth.com/api
+https://www.gethibiki.com/api
 ```
 
 ## Endpoints
@@ -39,7 +39,7 @@ Create enhanced content optimized for multiple social media platforms
 #### Example Request
 
 ```bash
-curl -X POST https://www.usethoth.com/api/v1/posts \
+curl -X POST https://www.gethibiki.com/api/v1/posts \
   -H "X-API-Key: your_api_key" \
   -H "Content-Type: application/json" \
   -d '{
@@ -87,7 +87,7 @@ Retrieve details and status of a previously created post
 #### Example Request
 
 ```bash
-curl -X GET https://www.usethoth.com/api/v1/posts/post_123abc \
+curl -X GET https://www.gethibiki.com/api/v1/posts/post_123abc \
   -H "X-API-Key: your_api_key"
 ```
 
@@ -124,7 +124,7 @@ Retrieve all posts created by the authenticated user with optional filtering and
 #### Example Request
 
 ```bash
-curl -X GET "https://www.usethoth.com/api/v1/posts?page=1&limit=10&status=draft" \
+curl -X GET "https://www.gethibiki.com/api/v1/posts?page=1&limit=10&status=draft" \
   -H "X-API-Key: your_api_key"
 ```
 
@@ -172,7 +172,7 @@ Update an existing post with new content, platforms, or status
 #### Example Request
 
 ```bash
-curl -X PUT https://www.usethoth.com/api/v1/posts/post_123abc \
+curl -X PUT https://www.gethibiki.com/api/v1/posts/post_123abc \
   -H "X-API-Key: your_api_key" \
   -H "Content-Type: application/json" \
   -d '{
@@ -211,7 +211,7 @@ Retrieve all brand styles created by the authenticated user
 #### Example Request
 
 ```bash
-curl -X GET https://www.usethoth.com/api/v1/brand-styles \
+curl -X GET https://www.gethibiki.com/api/v1/brand-styles \
   -H "X-API-Key: your_api_key"
 ```
 
@@ -249,7 +249,7 @@ Retrieve a specific brand style with full details including colors, tone, and im
 #### Example Request
 
 ```bash
-curl -X GET https://www.usethoth.com/api/v1/brand-styles/style_abc123 \
+curl -X GET https://www.gethibiki.com/api/v1/brand-styles/style_abc123 \
   -H "X-API-Key: your_api_key"
 ```
 

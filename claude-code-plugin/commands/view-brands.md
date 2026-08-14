@@ -1,6 +1,6 @@
 # View Brand Styles
 
-You are helping the user explore and understand their brand styles configured in Thoth.
+You are helping the user explore and understand their brand styles configured in Hibiki.
 
 ## Your Task
 
@@ -23,7 +23,7 @@ You are helping the user explore and understand their brand styles configured in
 - Present brand styles in a clean, organized format
 - Use the brand style ID prominently so users can copy it
 - Explain how to use brand styles in content creation
-- If no brand styles exist, guide users to create one in the Thoth platform
+- If no brand styles exist, guide users to create one in the Hibiki platform
 - Highlight which brand style is marked as default (if applicable)
 
 ## Example Flow
@@ -85,7 +85,7 @@ Fonts:
 
 - Use brand style IDs when creating content with `/create-content`
 - Brand styles ensure consistent voice across all platforms
-- Updating brand styles in Thoth will automatically apply to new content
+- Updating brand styles in Hibiki will automatically apply to new content
 - You can create multiple brand styles for different content types
 
 $ARGUMENTS

@@ -1,17 +1,17 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
-  "name": "io.github.zeiq-co/thoth-mcp",
-  "description": "MCP server for Thoth with multi-platform AI content generation",
+  "name": "io.github.gethibiki/mcp",
+  "description": "MCP server for Hibiki with multi-platform AI content generation",
   "version": "1.1.4",
   "repository": {
-    "url": "https://github.com/perminder-klair/thoth-mcp",
+    "url": "https://github.com/gethibiki/mcp",
     "source": "github"
   },
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
-      "identifier": "@usethoth/mcp-server",
+      "identifier": "@hibiki/mcp-server",
       "version": "1.1.4",
       "transport": {
         "type": "stdio"

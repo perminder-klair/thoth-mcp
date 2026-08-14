@@ -1,8 +1,8 @@
-# Thoth Plugin for Claude Code
+# Hibiki Plugin for Claude Code
 
 > Create, schedule, and manage multi-platform social media content with AI-powered optimization.
 
-The Thoth plugin brings powerful social media content creation capabilities to Claude Code. Generate platform-optimized posts, maintain brand consistency, and manage your content calendar—all without leaving your development environment.
+The Hibiki plugin brings powerful social media content creation capabilities to Claude Code. Generate platform-optimized posts, maintain brand consistency, and manage your content calendar—all without leaving your development environment.
 
 ## Features
 
@@ -34,15 +34,15 @@ The Thoth plugin brings powerful social media content creation capabilities to C
 
 ### Prerequisites
 
-1. **Thoth Account**: Sign up at [usethoth.com](https://www.usethoth.com)
-2. **API Key**: Generate an API key from your Thoth dashboard
+1. **Hibiki Account**: Sign up at [gethibiki.com](https://www.gethibiki.com)
+2. **API Key**: Generate an API key from your Hibiki dashboard
 3. **Claude Code**: Install Claude Code CLI
 
 ### Quick Install
 
 ```bash
 # Install the plugin
-claude plugin install thoth
+claude plugin install hibiki
 
 # Or install from local directory
 cd /path/to/claude-code-plugin
@@ -51,14 +51,14 @@ claude plugin install .
 
 ### Configuration
 
-Set your Thoth API key as an environment variable:
+Set your Hibiki API key as an environment variable:
 
 ```bash
 # Add to your ~/.bashrc, ~/.zshrc, or equivalent
-export THOTH_API_KEY="your-api-key-here"
+export HIBIKI_API_KEY="your-api-key-here"
 
 # Or create a .env file
-echo "THOTH_API_KEY=your-api-key-here" > ~/.config/claude-code/.env
+echo "HIBIKI_API_KEY=your-api-key-here" > ~/.config/claude-code/.env
 ```
 
 ### Verify Installation
@@ -434,7 +434,7 @@ claude /schedule-post "Campaign post 1 for launch date"
 
 ## MCP Tools Reference
 
-The plugin uses these Thoth MCP tools behind the scenes:
+The plugin uses these Hibiki MCP tools behind the scenes:
 
 | Tool | Description | Used By |
 |------|-------------|---------|
@@ -451,26 +451,26 @@ The plugin uses these Thoth MCP tools behind the scenes:
 
 ```bash
 # Required
-THOTH_API_KEY=your-api-key-here
+HIBIKI_API_KEY=your-api-key-here
 
 # Optional
-THOTH_BASE_URL=https://www.usethoth.com  # Default API URL
+HIBIKI_BASE_URL=https://www.gethibiki.com  # Default API URL
 ```
 
 ### Custom MCP Server Location
 
-If you want to use a self-hosted or development Thoth MCP server:
+If you want to use a self-hosted or development Hibiki MCP server:
 
 1. Edit `.mcp.json` in the plugin directory:
 
 ```json
 {
   "mcpServers": {
-    "thoth": {
+    "hibiki": {
       "command": "node",
-      "args": ["/path/to/local/thoth-mcp/dist/index.js", "--api-key", "${THOTH_API_KEY}"],
+      "args": ["/path/to/local/hibiki-mcp/dist/index.js", "--api-key", "${HIBIKI_API_KEY}"],
       "env": {
-        "THOTH_API_KEY": "${THOTH_API_KEY}"
+        "HIBIKI_API_KEY": "${HIBIKI_API_KEY}"
       }
     }
   }
@@ -482,9 +482,9 @@ If you want to use a self-hosted or development Thoth MCP server:
 ```json
 {
   "mcpServers": {
-    "thoth": {
-      "url": "https://your-thoth-server.com/mcp",
-      "apiKey": "${THOTH_API_KEY}"
+    "hibiki": {
+      "url": "https://your-hibiki-server.com/mcp",
+      "apiKey": "${HIBIKI_API_KEY}"
     }
   }
 }
@@ -499,24 +499,24 @@ If you want to use a self-hosted or development Thoth MCP server:
 claude plugin list
 
 # Reinstall if needed
-claude plugin install thoth
+claude plugin install hibiki
 ```
 
 ### API Key Issues
 
 ```bash
 # Check environment variable is set
-echo $THOTH_API_KEY
+echo $HIBIKI_API_KEY
 
 # Test API key with curl
-curl -H "X-API-Key: $THOTH_API_KEY" https://www.usethoth.com/api/v1/brand-styles
+curl -H "X-API-Key: $HIBIKI_API_KEY" https://www.gethibiki.com/api/v1/brand-styles
 ```
 
 ### MCP Server Not Connecting
 
 ```bash
 # Test MCP server directly
-npx @usethoth/mcp-server --api-key YOUR_KEY
+npx @hibiki/mcp-server --api-key YOUR_KEY
 
 # Check logs
 claude logs
@@ -529,8 +529,8 @@ claude logs
 claude plugin clear-cache
 
 # Reinstall plugin
-claude plugin uninstall thoth
-claude plugin install thoth
+claude plugin uninstall hibiki
+claude plugin install hibiki
 ```
 
 ## Examples
@@ -582,9 +582,9 @@ claude "When's the best time to post this for maximum engagement?"
 
 ## Support
 
-- **Issues**: [GitHub Issues](https://github.com/perminder-klair/thoth-mcp/issues)
-- **Documentation**: [Thoth Docs](https://www.usethoth.com/docs)
-- **MCP Server**: [@usethoth/mcp-server](https://www.npmjs.com/package/@usethoth/mcp-server)
+- **Issues**: [GitHub Issues](https://github.com/gethibiki/mcp/issues)
+- **Documentation**: [Hibiki Docs](https://www.gethibiki.com/docs)
+- **MCP Server**: [@hibiki/mcp-server](https://www.npmjs.com/package/@hibiki/mcp-server)
 
 ## Contributing
 
@@ -599,10 +599,10 @@ We welcome contributions! To contribute:
 
 MIT License - see [LICENSE](../LICENSE) for details
 
-## About Thoth
+## About Hibiki
 
-Thoth is an AI-powered content creation platform that helps teams create, optimize, and manage social media content across multiple platforms. Learn more at [usethoth.com](https://www.usethoth.com).
+Hibiki is an AI-powered content creation platform that helps teams create, optimize, and manage social media content across multiple platforms. Learn more at [gethibiki.com](https://www.gethibiki.com).
 
 ---
 
-Made with ❤️ by the Thoth Team
+Made with ❤️ by the Hibiki Team

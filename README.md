@@ -1,12 +1,12 @@
-# Thoth MCP Server
+# Hibiki MCP Server
 
-[![npm version](https://badge.fury.io/js/@usethoth%2Fmcp-server.svg)](https://www.npmjs.com/package/@usethoth/mcp-server)
-[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.zeiq--co%2Fthoth--mcp-blue)](https://registry.modelcontextprotocol.io/servers/io.github.zeiq-co/thoth-mcp)
+[![npm version](https://badge.fury.io/js/@hibiki%2Fmcp-server.svg)](https://www.npmjs.com/package/@hibiki/mcp-server)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.zeiq--co%2Fhibiki--mcp-blue)](https://registry.modelcontextprotocol.io/servers/io.github.gethibiki/mcp)
 [![Smithery](https://img.shields.io/badge/Smithery-Deploy-green)](https://smithery.ai/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![smithery badge](https://smithery.ai/badge/@perminder-klair/thoth-mcp)](https://smithery.ai/server/@perminder-klair/thoth-mcp)
+[![smithery badge](https://smithery.ai/badge/@gethibiki/mcp)](https://smithery.ai/server/@gethibiki/mcp)
 
-Model Context Protocol (MCP) server for [Thoth](https://usethoth.com) content creation platform. This server enables AI assistants and tools to create and retrieve content through Thoth's API.
+Model Context Protocol (MCP) server for [Hibiki](https://gethibiki.com) content creation platform. This server enables AI assistants and tools to create and retrieve content through Hibiki's API.
 
 **✨ NEW:** [Claude Code Plugin](#claude-code-plugin) now available with slash commands and specialized AI agents for streamlined content creation workflows!
 
@@ -14,12 +14,12 @@ Model Context Protocol (MCP) server for [Thoth](https://usethoth.com) content cr
 
 ```bash
 # Install via npx
-npx @usethoth/mcp-server --api-key YOUR_API_KEY
+npx @hibiki/mcp-server --api-key YOUR_API_KEY
 
 # Or configure in Claude Desktop (see Configuration below)
 ```
 
-Get your API key at [app.usethoth.com/settings/api-keys](https://app.usethoth.com/settings/api-keys)
+Get your API key at [www.gethibiki.com/settings/api-keys](https://www.gethibiki.com/settings/api-keys)
 
 ## Table of Contents
 
@@ -56,7 +56,7 @@ Get your API key at [app.usethoth.com/settings/api-keys](https://app.usethoth.co
 
 ### What is it?
 
-The Thoth plugin for Claude Code provides:
+The Hibiki plugin for Claude Code provides:
 
 - **5 Slash Commands**: Quick access to common workflows
   - `/create-content` - Create multi-platform posts with AI guidance
@@ -74,10 +74,10 @@ The Thoth plugin for Claude Code provides:
 
 ```bash
 # Install the plugin
-claude plugin install thoth
+claude plugin install hibiki
 
 # Set your API key
-export THOTH_API_KEY="your-api-key-here"
+export HIBIKI_API_KEY="your-api-key-here"
 
 # Start creating content
 claude /create-content "Announcing our new feature"
@@ -102,7 +102,7 @@ See [claude-code-plugin/README.md](./claude-code-plugin/README.md) for:
 
 ### Via MCP Registry (Recommended)
 
-The server is published in the [official MCP Registry](https://registry.modelcontextprotocol.io/) as `io.github.zeiq-co/thoth-mcp`.
+The server is published in the [official MCP Registry](https://registry.modelcontextprotocol.io/) as `io.github.gethibiki/mcp`.
 
 Browse and install via the registry web interface, or configure directly in your MCP client (see [MCP Client Configuration](#mcp-client-configuration) below).
 
@@ -117,22 +117,22 @@ The easiest way to get started is through [Smithery](https://smithery.ai/), whic
 
 Install from Smithery:
 
-1. Visit the [Thoth MCP Server on Smithery](https://smithery.ai/server/@perminder-klair/thoth-mcp)
+1. Visit the [Hibiki MCP Server on Smithery](https://smithery.ai/server/@gethibiki/mcp)
 2. Click "Install"
-3. Enter your Thoth API key when prompted
+3. Enter your Hibiki API key when prompted
 4. Start using immediately in Claude Desktop or other MCP clients
 
 ### Global Installation (via npx)
 
 ```bash
-npx @usethoth/mcp-server --api-key YOUR_API_KEY
+npx @hibiki/mcp-server --api-key YOUR_API_KEY
 ```
 
 ### Local Development
 
 ```bash
-git clone https://github.com/perminder-klair/thoth-mcp.git
-cd thoth-mcp
+git clone https://github.com/gethibiki/mcp.git
+cd hibiki-mcp
 pnpm install
 pnpm build
 ```
@@ -141,9 +141,9 @@ pnpm build
 
 ### Prerequisites
 
-You'll need a Thoth API key. Generate one at:
+You'll need a Hibiki API key. Generate one at:
 
-- Production: <https://app.usethoth.com/settings/api-keys>
+- Production: <https://www.gethibiki.com/settings/api-keys>
 - Development: <http://localhost:3000/settings/api-keys>
 
 ### Running the Server
@@ -153,21 +153,21 @@ You'll need a Thoth API key. Generate one at:
 This is the default mode for use with MCP clients like Claude Desktop:
 
 ```bash
-npx @usethoth/mcp-server --api-key YOUR_API_KEY
+npx @hibiki/mcp-server --api-key YOUR_API_KEY
 ```
 
 Or debug with MCP Inspector:
 
 ```bash
-npx @modelcontextprotocol/inspector npx @usethoth/mcp-server --api-key YOUR_API_KEY
+npx @modelcontextprotocol/inspector npx @hibiki/mcp-server --api-key YOUR_API_KEY
 ```
 
 With custom base URL:
 
 ```bash
-npx @usethoth/mcp-server \
+npx @hibiki/mcp-server \
   --api-key YOUR_API_KEY \
-  --base-url https://app.usethoth.com
+  --base-url https://www.gethibiki.com
 ```
 
 #### Remote HTTP Server Mode
@@ -175,7 +175,7 @@ npx @usethoth/mcp-server \
 Run the server in HTTP mode for cloud deployments (like Smithery) or to expose the server over HTTP:
 
 ```bash
-npx @usethoth/mcp-server --remote --api-key YOUR_API_KEY
+npx @hibiki/mcp-server --remote --api-key YOUR_API_KEY
 ```
 
 The server will start an HTTP server on port 8081 (configurable via `PORT` environment variable) with:
@@ -186,10 +186,10 @@ The server will start an HTTP server on port 8081 (configurable via `PORT` envir
 With custom configuration:
 
 ```bash
-PORT=3000 npx @usethoth/mcp-server \
+PORT=3000 npx @hibiki/mcp-server \
   --remote \
   --api-key YOUR_API_KEY \
-  --base-url https://app.usethoth.com
+  --base-url https://www.gethibiki.com
 ```
 
 **Note:** In HTTP mode, the server implements [MCP Streamable HTTP transport](https://modelcontextprotocol.io/specification/2025-03-26/basic/transports#streamable-http) with proper CORS configuration for browser-based clients.
@@ -201,24 +201,24 @@ Instead of command-line flags, you can use environment variables:
 **For stdio mode:**
 
 ```bash
-export THOTH_API_KEY=your_api_key
-export THOTH_BASE_URL=http://localhost:3000
-npx @usethoth/mcp-server
+export HIBIKI_API_KEY=your_api_key
+export HIBIKI_BASE_URL=http://localhost:3000
+npx @hibiki/mcp-server
 ```
 
 **For HTTP mode:**
 
 ```bash
-export THOTH_API_KEY=your_api_key
-export THOTH_BASE_URL=https://www.usethoth.com
+export HIBIKI_API_KEY=your_api_key
+export HIBIKI_BASE_URL=https://www.gethibiki.com
 export PORT=8081
-npx @usethoth/mcp-server --remote
+npx @hibiki/mcp-server --remote
 ```
 
 Available environment variables:
 
-- `THOTH_API_KEY` - Your Thoth API key (stdio mode only; HTTP mode uses query params)
-- `THOTH_BASE_URL` - Base URL for Thoth API (default: `https://www.usethoth.com`)
+- `HIBIKI_API_KEY` - Your Hibiki API key (stdio mode only; HTTP mode uses query params)
+- `HIBIKI_BASE_URL` - Base URL for Hibiki API (default: `https://www.gethibiki.com`)
 - `PORT` - HTTP server port (HTTP mode only, default: `8081`)
 
 ## MCP Client Configuration
@@ -233,10 +233,10 @@ Add to your Claude Desktop config file:
 ```json
 {
   "mcpServers": {
-    "thoth": {
+    "hibiki": {
       "command": "npx",
       "args": [
-        "@usethoth/mcp-server",
+        "@hibiki/mcp-server",
         "--api-key",
         "YOUR_API_KEY",
         "--base-url",
@@ -253,7 +253,7 @@ For other MCP clients that support stdio transport, use a similar configuration 
 
 ## Available Tools
 
-The server provides 6 tools for managing Thoth content:
+The server provides 6 tools for managing Hibiki content:
 
 | Tool | Description |
 |------|-------------|
@@ -461,7 +461,7 @@ pnpm dev
 
 ## API Integration
 
-The MCP server connects to Thoth's REST API endpoints:
+The MCP server connects to Hibiki's REST API endpoints:
 
 - `POST /api/v1/posts` - Create new posts
 - `GET /api/v1/posts/{postId}` - Retrieve single post
@@ -536,7 +536,7 @@ The server provides detailed error messages for common issues:
 Start the server in HTTP mode:
 
 ```bash
-npx @usethoth/mcp-server --remote --api-key YOUR_API_KEY
+npx @hibiki/mcp-server --remote --api-key YOUR_API_KEY
 ```
 
 Test the health endpoint:
@@ -583,7 +583,7 @@ Or use with a Streamable HTTP MCP client that supports query-based configuration
 - Verify `smithery.yaml` and `Dockerfile` are in the repository root
 - Check the build logs in Smithery dashboard for specific errors
 - Ensure all dependencies are declared in `package.json`
-- Try building the Docker image locally: `docker build -t thoth-mcp .`
+- Try building the Docker image locally: `docker build -t hibiki-mcp .`
 
 ## Contributing
 
@@ -610,11 +610,11 @@ See [PUBLISHING.md](PUBLISHING.md) for detailed instructions on building and pub
 ## Support
 
 - **Smithery**: <https://smithery.ai/> (One-click deployment)
-- **MCP Registry**: <https://registry.modelcontextprotocol.io/servers/io.github.zeiq-co/thoth-mcp>
-- **npm Package**: <https://www.npmjs.com/package/@usethoth/mcp-server>
-- **Documentation**: <https://docs.usethoth.com>
-- **Issues**: <https://github.com/perminder-klair/thoth-mcp/issues>
-- **API Reference**: <https://docs.usethoth.com/api>
+- **MCP Registry**: <https://registry.modelcontextprotocol.io/servers/io.github.gethibiki/mcp>
+- **npm Package**: <https://www.npmjs.com/package/@hibiki/mcp-server>
+- **Documentation**: <https://docs.gethibiki.com>
+- **Issues**: <https://github.com/gethibiki/mcp/issues>
+- **API Reference**: <https://docs.gethibiki.com/api>
 
 ## License
 
@@ -663,6 +663,6 @@ MIT License - see the [LICENSE](LICENSE) file for details.
 ### v1.0.0 (2025-10-08)
 
 - Initial release
-- Support for 6 Thoth API tools
+- Support for 6 Hibiki API tools
 - Multi-platform content creation
 - Brand style integration

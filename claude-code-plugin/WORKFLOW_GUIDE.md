@@ -1,4 +1,4 @@
-# Supercharge Your Social Media Workflow with Thoth's Claude Code Plugin
+# Supercharge Your Social Media Workflow with Hibiki's Claude Code Plugin
 
 > A complete guide to integrating AI-powered content creation into your daily workflow
 
@@ -8,11 +8,11 @@
 
 ## Introduction
 
-If you're managing social media content, you know the drill: brainstorm ideas in Notion, draft content in Google Docs, switch to Thoth's web interface, copy-paste, schedule, repeat. By the end of the day, you've switched contexts dozens of times and your creative flow is in shambles.
+If you're managing social media content, you know the drill: brainstorm ideas in Notion, draft content in Google Docs, switch to Hibiki's web interface, copy-paste, schedule, repeat. By the end of the day, you've switched contexts dozens of times and your creative flow is in shambles.
 
 **What if you could do all of this without leaving your terminal?**
 
-That's exactly what the Thoth Claude Code plugin enables. It's not just about convenience—it's about maintaining flow state, working faster, and letting AI handle the heavy lifting while you focus on strategy and creativity.
+That's exactly what the Hibiki Claude Code plugin enables. It's not just about convenience—it's about maintaining flow state, working faster, and letting AI handle the heavy lifting while you focus on strategy and creativity.
 
 ### What is Claude Code?
 
@@ -28,7 +28,7 @@ Traditional content creation workflows involve:
 - ⏰ **Scheduling headaches** across time zones
 - 🎨 **Inconsistent** brand voice across platforms
 
-With the Thoth plugin, you get:
+With the Hibiki plugin, you get:
 
 - ✨ **AI-powered content creation** right in your terminal
 - 🚀 **Instant multi-platform optimization** with one command
@@ -57,8 +57,8 @@ Let's get you up and running with your first AI-generated post.
 
 Before we begin, make sure you have:
 
-- ✅ **Thoth account** ([sign up here](https://www.usethoth.com) if you don't have one)
-- ✅ **Thoth API key** (get it from [Settings → API Keys](https://app.usethoth.com/settings/api-keys))
+- ✅ **Hibiki account** ([sign up here](https://www.gethibiki.com) if you don't have one)
+- ✅ **Hibiki API key** (get it from [Settings → API Keys](https://www.gethibiki.com/settings/api-keys))
 - ✅ **Claude Code CLI** installed
 - ✅ **Terminal** you're comfortable with (Terminal, iTerm2, etc.)
 
@@ -66,13 +66,13 @@ Before we begin, make sure you have:
 
 ```bash
 # Step 1: Install the plugin
-claude plugin install thoth
+claude plugin install hibiki
 
 # Step 2: Set your API key
-export THOTH_API_KEY="your-api-key-here"
+export HIBIKI_API_KEY="your-api-key-here"
 
 # Add to your shell profile for persistence
-echo 'export THOTH_API_KEY="your-api-key-here"' >> ~/.zshrc  # or ~/.bashrc
+echo 'export HIBIKI_API_KEY="your-api-key-here"' >> ~/.zshrc  # or ~/.bashrc
 ```
 
 ### Verify Installation (30 seconds)
@@ -82,7 +82,7 @@ echo 'export THOTH_API_KEY="your-api-key-here"' >> ~/.zshrc  # or ~/.bashrc
 claude plugin list
 
 # You should see:
-# thoth - Social media content creation powered by Thoth
+# hibiki - Social media content creation powered by Hibiki
 ```
 
 ### Create Your First Post (2 minutes)
@@ -122,7 +122,7 @@ Big news! 🚀 We just launched a feature that helps teams collaborate 10x faste
 
 Say goodbye to endless email threads and hello to seamless teamwork.
 
-Try it today → usethoth.com
+Try it today → gethibiki.com
 
 #ProductLaunch #Collaboration #Productivity
 
@@ -133,12 +133,12 @@ to revolutionize team collaboration.
 [Full LinkedIn version with detailed benefits, call-to-action, and professional hashtags]
 
 📅 Status: Draft
-🎨 Image: https://img.usethoth.com/abc-123.png
+🎨 Image: https://img.gethibiki.com/abc-123.png
 
 Next steps:
 - Preview: claude /preview-post abc-123-def-456
 - Schedule: claude /schedule-post [specify time]
-- Publish now: [Use Thoth dashboard]
+- Publish now: [Use Hibiki dashboard]
 ```
 
 **Congratulations!** You just created your first multi-platform post with AI in under 3 minutes. No web interface, no copy-pasting, no manual platform optimization.
@@ -205,7 +205,7 @@ A few questions:
 
 1. Who's your target audience? (Beginners, intermediate, advanced users?)
 2. What's the main problem they're trying to solve?
-3. Do you want to promote Thoth specifically, or keep it generic?
+3. Do you want to promote Hibiki specifically, or keep it generic?
 
 Based on how-to content performance, I recommend:
 - LINKEDIN: Long-form with step-by-step breakdown (highest engagement for tutorials)
@@ -810,7 +810,7 @@ claude "Social Media Optimizer, I have two variants of the same announcement (po
 # Test and learn
 # Schedule variant A for Week 1
 # Schedule variant B for Week 2
-# Compare engagement in Thoth dashboard
+# Compare engagement in Hibiki dashboard
 # Apply learnings to future content
 ```
 
@@ -835,12 +835,12 @@ ts "Schedule this"       # Instead of claude /schedule-post
 
 ```bash
 # Create a snippets file
-echo 'Content Creator, create Twitter thread about [TOPIC]' > ~/thoth-snippets.txt
-echo 'Brand Manager, review these posts for consistency' >> ~/thoth-snippets.txt
-echo 'Social Media Optimizer, when should I post this?' >> ~/thoth-snippets.txt
+echo 'Content Creator, create Twitter thread about [TOPIC]' > ~/hibiki-snippets.txt
+echo 'Brand Manager, review these posts for consistency' >> ~/hibiki-snippets.txt
+echo 'Social Media Optimizer, when should I post this?' >> ~/hibiki-snippets.txt
 
 # Use with cat and pipe
-cat ~/thoth-snippets.txt | grep "Twitter" | xargs -I {} claude "{}"
+cat ~/hibiki-snippets.txt | grep "Twitter" | xargs -I {} claude "{}"
 ```
 
 ---
@@ -941,7 +941,7 @@ claude "Brand Manager, compare posts from this month vs. last month. Are we main
 
 ### Backup and Recovery
 
-**Your content lives in Thoth's platform, not just locally:**
+**Your content lives in Hibiki's platform, not just locally:**
 
 ```bash
 # Always verify posts are created:
@@ -953,7 +953,7 @@ echo "Launch post: post-abc-123" >> ~/content-calendar.txt
 # Review before major delete operations
 ```
 
-**The plugin is stateless - all your content is safe in Thoth:**
+**The plugin is stateless - all your content is safe in Hibiki:**
 
 - Uninstalling the plugin doesn't delete your content
 - You can reinstall and access everything
@@ -1068,7 +1068,7 @@ While the plugin doesn't show analytics, establish a review rhythm:
 
 ```bash
 # Weekly: Note what performed well
-# Use Thoth dashboard for analytics
+# Use Hibiki dashboard for analytics
 # Then ask:
 claude "Social Media Optimizer, based on the fact that [specific post type] performed well last week, what should I create more of?"
 
@@ -1094,7 +1094,7 @@ claude /create-content "Idea from Notion: [content here]"
 
 # After creation:
 # 4. Copy post ID back to Notion
-# 5. Link: https://app.usethoth.com/posts/[post-id]
+# 5. Link: https://www.gethibiki.com/posts/[post-id]
 ```
 
 ### Scripting Repetitive Tasks
@@ -1162,10 +1162,10 @@ claude /create-content "Check out this new feature" --image-url https://yourhost
 claude plugin list
 
 # If not listed, reinstall:
-claude plugin install thoth
+claude plugin install hibiki
 
 # Verify API key is set:
-echo $THOTH_API_KEY
+echo $HIBIKI_API_KEY
 ```
 
 ### Q: "API key invalid" error
@@ -1173,14 +1173,14 @@ echo $THOTH_API_KEY
 **Solution:**
 
 ```bash
-# Regenerate API key in Thoth dashboard:
-# https://app.usethoth.com/settings/api-keys
+# Regenerate API key in Hibiki dashboard:
+# https://www.gethibiki.com/settings/api-keys
 
 # Update your environment:
-export THOTH_API_KEY="new-key-here"
+export HIBIKI_API_KEY="new-key-here"
 
 # Add to shell profile:
-echo 'export THOTH_API_KEY="new-key"' >> ~/.zshrc
+echo 'export HIBIKI_API_KEY="new-key"' >> ~/.zshrc
 
 # Reload shell:
 source ~/.zshrc
@@ -1245,11 +1245,11 @@ claude /manage-posts status:scheduled
 # 2. Check the schedule time is correct:
 claude /preview-post post-id-123
 
-# 3. Verify in Thoth web dashboard:
-# https://app.usethoth.com/posts
+# 3. Verify in Hibiki web dashboard:
+# https://www.gethibiki.com/posts
 
 # 4. Check if social accounts are connected:
-# https://app.usethoth.com/settings/integrations
+# https://www.gethibiki.com/settings/integrations
 ```
 
 ### Q: How do I delete a post?
@@ -1273,7 +1273,7 @@ claude /manage-posts
 claude plugin clear-cache
 
 # Check for updates:
-claude plugin update thoth
+claude plugin update hibiki
 
 # Verify only needed plugins are installed:
 claude plugin list
@@ -1284,21 +1284,21 @@ claude plugin list
 **Best practice:**
 
 - ❌ **Don't** share personal API keys
-- ✅ **Do** create team API keys in Thoth dashboard
+- ✅ **Do** create team API keys in Hibiki dashboard
 - ✅ **Do** use environment variables, not hardcoded keys
 - ✅ **Do** rotate keys quarterly for security
 
 ```bash
 # Each team member:
-export THOTH_API_KEY="team-key-here"
+export HIBIKI_API_KEY="team-key-here"
 
 # For agencies: Create separate keys per client
-export THOTH_CLIENT_A="client-a-key"
-export THOTH_CLIENT_B="client-b-key"
+export HIBIKI_CLIENT_A="client-a-key"
+export HIBIKI_CLIENT_B="client-b-key"
 
 # Switch between clients:
-export THOTH_API_KEY=$THOTH_CLIENT_A  # Work on Client A
-export THOTH_API_KEY=$THOTH_CLIENT_B  # Switch to Client B
+export HIBIKI_API_KEY=$HIBIKI_CLIENT_A  # Work on Client A
+export HIBIKI_API_KEY=$HIBIKI_CLIENT_B  # Switch to Client B
 ```
 
 ### Q: Can I use this in CI/CD?
@@ -1309,7 +1309,7 @@ export THOTH_API_KEY=$THOTH_CLIENT_B  # Switch to Client B
 # In your GitHub Actions workflow:
 - name: Create release announcement
   env:
-    THOTH_API_KEY: ${{ secrets.THOTH_API_KEY }}
+    HIBIKI_API_KEY: ${{ secrets.HIBIKI_API_KEY }}
   run: |
     claude /create-content "Just released version ${{ github.ref_name }}"
     claude /schedule-post "Release notes for launch day"
@@ -1319,7 +1319,7 @@ export THOTH_API_KEY=$THOTH_CLIENT_B  # Switch to Client B
 
 ## Next Steps
 
-Congratulations! You now have a comprehensive understanding of how to integrate the Thoth Claude Code plugin into your workflows.
+Congratulations! You now have a comprehensive understanding of how to integrate the Hibiki Claude Code plugin into your workflows.
 
 ### Immediate Action Items
 
@@ -1345,14 +1345,14 @@ Congratulations! You now have a comprehensive understanding of how to integrate 
 
 - **Plugin Documentation:** [claude-code-plugin/README.md](./README.md)
 - **MCP Server Docs:** [Main README.md](../README.md)
-- **Thoth Platform Docs:** [docs.usethoth.com](https://docs.usethoth.com)
+- **Hibiki Platform Docs:** [docs.gethibiki.com](https://docs.gethibiki.com)
 - **Claude Code Docs:** [docs.claude.com/claude-code](https://docs.claude.com/claude-code)
 
 ### Join the Community
 
-- **GitHub Issues:** Report bugs or request features at [github.com/perminder-klair/thoth-mcp/issues](https://github.com/perminder-klair/thoth-mcp/issues)
+- **GitHub Issues:** Report bugs or request features at [github.com/gethibiki/mcp/issues](https://github.com/gethibiki/mcp/issues)
 - **Discussions:** Share workflows and tips
-- **Twitter:** Follow [@usethoth](https://twitter.com/usethoth) for updates
+- **Twitter:** Follow [@hibiki](https://twitter.com/usehibiki) for updates
 
 ### Share Your Workflows
 
@@ -1366,7 +1366,7 @@ We'd love to hear how you're using the plugin! Share your workflows, tips, and s
 
 ## Conclusion
 
-The Thoth Claude Code plugin isn't just a productivity tool—it's a fundamental shift in how you approach content creation.
+The Hibiki Claude Code plugin isn't just a productivity tool—it's a fundamental shift in how you approach content creation.
 
 **Before:** Context switching, manual optimization, inconsistent brand voice, hours of work.
 
@@ -1381,6 +1381,6 @@ Your audience deserves content that's thoughtfully crafted, platform-optimized, 
 ---
 
 *Last updated: October 10, 2025*
-*Questions? Issues? → [github.com/perminder-klair/thoth-mcp/issues](https://github.com/perminder-klair/thoth-mcp/issues)*
+*Questions? Issues? → [github.com/gethibiki/mcp/issues](https://github.com/gethibiki/mcp/issues)*
 
-**Made with ❤️ by the Thoth Team**
+**Made with ❤️ by the Hibiki Team**

@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a Model Context Protocol (MCP) server for the Thoth content creation platform. It enables AI assistants to create and retrieve multi-platform social media content through Thoth's API. The server runs in stdio mode for local MCP clients like Claude Desktop.
+This is a Model Context Protocol (MCP) server for the Hibiki content creation platform. It enables AI assistants to create and retrieve multi-platform social media content through Hibiki's API. The server runs in stdio mode for local MCP clients like Claude Desktop.
 
 ## Build and Development Commands
 
@@ -49,7 +49,7 @@ npx @modelcontextprotocol/inspector pnpm start -- --api-key YOUR_API_KEY
 All tools in `src/tools/` follow the same pattern:
 
 1. Export a Zod input schema (e.g., `createPostInputSchema`)
-2. Export an async function that calls the Thoth API
+2. Export an async function that calls the Hibiki API
 3. Export a formatter function that converts the API response to markdown
 
 Tool files:
@@ -72,7 +72,7 @@ Both are handled in the `ReadResourceRequestSchema` handler in src/index.ts.
 
 ## API Integration
 
-The server calls Thoth's REST API at the configured base URL (default: `https://www.usethoth.com`):
+The server calls Hibiki's REST API at the configured base URL (default: `https://www.gethibiki.com`):
 
 - `POST /api/v1/posts` - Create posts
 - `GET /api/v1/posts/{postId}` - Get single post
@@ -81,7 +81,7 @@ The server calls Thoth's REST API at the configured base URL (default: `https://
 - `GET /api/v1/brand-styles` - List brand styles
 - `GET /api/v1/brand-styles/{brandStyleId}` - Get brand style
 
-All requests require `X-API-Key` header. Full API documentation is in docs/thoth-api-documentation.md.
+All requests require `X-API-Key` header. Full API documentation is in docs/hibiki-api-documentation.md.
 
 ## Key Patterns
 
@@ -89,7 +89,7 @@ All requests require `X-API-Key` header. Full API documentation is in docs/thoth
 
 1. Create new file in `src/tools/` following the existing pattern
 2. Define Zod input schema for validation
-3. Implement async function that calls Thoth API
+3. Implement async function that calls Hibiki API
 4. Implement formatter function for markdown output
 5. Import and register in src/index.ts:
    - Add to `ListToolsRequestSchema` handler

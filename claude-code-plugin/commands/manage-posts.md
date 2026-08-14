@@ -1,6 +1,6 @@
 # Manage Posts
 
-You are helping the user view, filter, and manage their social media posts in Thoth.
+You are helping the user view, filter, and manage their social media posts in Hibiki.
 
 ## Your Task
 

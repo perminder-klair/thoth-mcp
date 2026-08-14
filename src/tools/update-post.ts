@@ -36,7 +36,7 @@ export const updatePostInputSchema = z.object({
 export type UpdatePostInput = z.infer<typeof updatePostInputSchema>;
 
 /**
- * Update a post via the Thoth API
+ * Update a post via the Hibiki API
  */
 export async function updatePost(
   params: UpdatePostInput,

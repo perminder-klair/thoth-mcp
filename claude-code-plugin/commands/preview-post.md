@@ -53,7 +53,7 @@ You are helping the user preview how their content will appear on different soci
 ## Guidelines
 
 - Use the MCP resource `preview://{postId}/{platform}` for platform-specific views
-- Highlight platform-specific optimizations Thoth has applied
+- Highlight platform-specific optimizations Hibiki has applied
 - Show character counts where relevant
 - Indicate if content is truncated for any platform
 - Suggest edits if content doesn't fit platform constraints
@@ -74,24 +74,24 @@ Excited to announce the launch of our new AI-powered content platform! 🚀
 
 Create, schedule, and optimize posts across all major social networks with just a few clicks.
 
-Learn more: usethoth.com
+Learn more: gethibiki.com
 
 #ContentCreation #SocialMedia #AI
 ---
 
 💼 LINKEDIN (Professional tone, 487 characters)
 ---
-We're thrilled to announce the official launch of Thoth, our AI-powered content creation platform.
+We're thrilled to announce the official launch of Hibiki, our AI-powered content creation platform.
 
-Thoth helps marketing teams:
+Hibiki helps marketing teams:
 • Create platform-optimized content
 • Maintain brand consistency
 • Schedule posts across networks
 • Generate engaging visuals
 
-Join 1,000+ teams already using Thoth to streamline their social media workflow.
+Join 1,000+ teams already using Hibiki to streamline their social media workflow.
 
-Discover how: usethoth.com
+Discover how: gethibiki.com
 
 #MarketingTech #ContentStrategy #AITools
 ---
@@ -104,7 +104,7 @@ The future of social media management is here! ✨
 
 [Full caption with emojis and engaging format]
 
-#Thoth #ContentCreation #SocialMediaMarketing #AIContent
+#Hibiki #ContentCreation #SocialMediaMarketing #AIContent
 ---
 
 Which platform would you like to focus on, or would you like to see all platforms?

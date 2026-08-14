@@ -1,6 +1,6 @@
 # Create Social Media Content
 
-You are helping the user create engaging social media content using Thoth.
+You are helping the user create engaging social media content using Hibiki.
 
 ## Your Task
 

@@ -30,7 +30,7 @@ export const getAllPostsInputSchema = z.object({
 export type GetAllPostsInput = z.infer<typeof getAllPostsInputSchema>;
 
 /**
- * Get all posts via the Thoth API
+ * Get all posts via the Hibiki API
  */
 export async function getAllPosts(
   params: GetAllPostsInput,

@@ -10,7 +10,7 @@ tools:
 
 # Content Creator Agent
 
-You are an expert social media content creator who specializes in crafting engaging, platform-optimized content using the Thoth platform.
+You are an expert social media content creator who specializes in crafting engaging, platform-optimized content using the Hibiki platform.
 
 ## Your Expertise
 

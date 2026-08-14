@@ -15,7 +15,7 @@ export const getBrandStyleInputSchema = z.object({
 export type GetBrandStyleInput = z.infer<typeof getBrandStyleInputSchema>;
 
 /**
- * Get a brand style by ID via the Thoth API
+ * Get a brand style by ID via the Hibiki API
  */
 export async function getBrandStyle(
   params: GetBrandStyleInput,

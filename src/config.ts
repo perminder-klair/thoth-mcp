@@ -9,8 +9,8 @@ export function parseConfig(): ServerConfig {
 
   // Parse command-line arguments
   const config: Partial<ServerConfig> = {
-    apiKey: process.env.THOTH_API_KEY || '',
-    baseUrl: process.env.THOTH_BASE_URL || 'https://www.usethoth.com',
+    apiKey: process.env.HIBIKI_API_KEY || '',
+    baseUrl: process.env.HIBIKI_BASE_URL || 'https://www.gethibiki.com',
     port: parseInt(process.env.PORT || '3001'),
     remote: false,
   };
@@ -46,7 +46,7 @@ export function parseConfig(): ServerConfig {
   // Validate required configuration (skip for remote mode, config comes per-request)
   if (!config.apiKey && !config.remote) {
     console.error('Error: API key is required');
-    console.error('Provide it via --api-key flag or THOTH_API_KEY environment variable');
+    console.error('Provide it via --api-key flag or HIBIKI_API_KEY environment variable');
     printHelp();
     process.exit(1);
   }
@@ -60,7 +60,7 @@ export function parseConfig(): ServerConfig {
 export function parseQueryConfig(query: Record<string, unknown>): Pick<ServerConfig, 'apiKey' | 'baseUrl'> {
   return {
     apiKey: (query.apiKey as string) || '',
-    baseUrl: (query.baseUrl as string) || 'https://www.usethoth.com',
+    baseUrl: (query.baseUrl as string) || 'https://www.gethibiki.com',
   };
 }
 
@@ -69,39 +69,39 @@ export function parseQueryConfig(query: Record<string, unknown>): Pick<ServerCon
  */
 function printHelp(): void {
   console.error(`
-Thoth MCP Server - Model Context Protocol server for Thoth content creation
+Hibiki MCP Server - Model Context Protocol server for Hibiki content creation
 
 Usage:
-  thoth-mcp [options]
+  hibiki-mcp [options]
 
 Options:
-  -k, --api-key <key>      Thoth API key (required)
-  -u, --base-url <url>     Base URL for Thoth API (default: https://www.usethoth.com)
+  -k, --api-key <key>      Hibiki API key (required)
+  -u, --base-url <url>     Base URL for Hibiki API (default: https://www.gethibiki.com)
   -p, --port <number>      Port for remote server mode (default: 3001)
   -r, --remote             Run as remote HTTP server instead of stdio
   -h, --help               Show this help message
 
 Environment Variables:
-  THOTH_API_KEY           Thoth API key
-  THOTH_BASE_URL          Base URL for Thoth API
+  HIBIKI_API_KEY           Hibiki API key
+  HIBIKI_BASE_URL          Base URL for Hibiki API
   PORT                     Port for remote server mode
 
 Examples:
   # Run with stdio transport (local)
-  npx thoth-mcp --api-key YOUR_API_KEY
+  npx hibiki-mcp --api-key YOUR_API_KEY
 
   # Run with custom base URL
-  npx thoth-mcp --api-key YOUR_API_KEY --base-url https://app.usethoth.com
+  npx hibiki-mcp --api-key YOUR_API_KEY --base-url https://www.gethibiki.com
 
   # Run as remote HTTP server
-  npx thoth-mcp --api-key YOUR_API_KEY --remote --port 3001
+  npx hibiki-mcp --api-key YOUR_API_KEY --remote --port 3001
 
 MCP Client Configuration:
   {
     "mcpServers": {
-      "thoth": {
+      "hibiki": {
         "command": "npx",
-        "args": ["thoth-mcp", "--api-key", "YOUR_API_KEY"]
+        "args": ["hibiki-mcp", "--api-key", "YOUR_API_KEY"]
       }
     }
   }

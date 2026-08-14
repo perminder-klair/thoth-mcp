@@ -15,7 +15,7 @@ export const getPostInputSchema = z.object({
 export type GetPostInput = z.infer<typeof getPostInputSchema>;
 
 /**
- * Get a post by ID via the Thoth API
+ * Get a post by ID via the Hibiki API
  */
 export async function getPost(
   params: GetPostInput,

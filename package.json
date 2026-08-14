@@ -1,12 +1,12 @@
 {
-  "name": "@usethoth/mcp-server",
+  "name": "@hibiki/mcp-server",
   "version": "1.1.4",
-  "description": "Model Context Protocol server for Thoth content creation platform",
-  "mcpName": "io.github.zeiq-co/thoth-mcp",
+  "description": "Model Context Protocol server for Hibiki content creation platform",
+  "mcpName": "io.github.gethibiki/mcp",
   "type": "module",
   "main": "./dist/index.js",
   "bin": {
-    "thoth-mcp": "./dist/index.js"
+    "hibiki-mcp": "./dist/index.js"
   },
   "files": [
     "dist"
@@ -28,19 +28,19 @@
   "keywords": [
     "mcp",
     "model-context-protocol",
-    "thoth",
+    "hibiki",
     "content-creation",
     "ai"
   ],
-  "author": "Thoth Team",
+  "author": "Hibiki Team",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/perminder-klair/thoth-mcp.git"
+    "url": "https://github.com/gethibiki/mcp.git"
   },
-  "homepage": "https://github.com/perminder-klair/thoth-mcp#readme",
+  "homepage": "https://github.com/gethibiki/mcp#readme",
   "bugs": {
-    "url": "https://github.com/perminder-klair/thoth-mcp/issues"
+    "url": "https://github.com/gethibiki/mcp/issues"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.18.0",

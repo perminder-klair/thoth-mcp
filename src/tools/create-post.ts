@@ -15,7 +15,7 @@ export const createPostInputSchema = z.object({
     .string()
     .min(1, 'Content is required')
     .max(10000, 'Content must be less than 10,000 characters')
-    .describe('The idea or prompt for Thoth to generate platform-specific content from'),
+    .describe('The idea or prompt for Hibiki to generate platform-specific content from'),
   platforms: z
     .array(platformSchema)
     .min(1, 'At least one platform is required')
@@ -55,7 +55,7 @@ export const createPostInputSchema = z.object({
 export type CreatePostInput = z.infer<typeof createPostInputSchema>;
 
 /**
- * Create a new post via the Thoth API
+ * Create a new post via the Hibiki API
  */
 export async function createPost(
   params: CreatePostInput,

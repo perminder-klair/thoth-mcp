@@ -52,7 +52,7 @@ function createMCPServer(config: ReturnType<typeof parseConfig>): Server {
   // Create MCP server instance
   const server = new Server(
     {
-      name: 'thoth-mcp',
+      name: 'hibiki-mcp',
       version: '1.0.0',
     },
     {
@@ -481,7 +481,7 @@ async function main(): Promise<void> {
 
     // Health check endpoint
     app.get('/health', (_req, res) => {
-      res.json({ status: 'ok', service: 'thoth-mcp' });
+      res.json({ status: 'ok', service: 'hibiki-mcp' });
     });
 
     // MCP endpoint
@@ -532,7 +532,7 @@ async function main(): Promise<void> {
 
     // Start HTTP server
     app.listen(port, '0.0.0.0', () => {
-      console.error(`Thoth MCP Server started (HTTP mode)`);
+      console.error(`Hibiki MCP Server started (HTTP mode)`);
       console.error(`Listening on port ${port}`);
       console.error(`MCP endpoint: http://0.0.0.0:${port}/mcp`);
     });
@@ -541,7 +541,7 @@ async function main(): Promise<void> {
     const server = createMCPServer(config);
     const transport = new StdioServerTransport();
     await server.connect(transport);
-    console.error('Thoth MCP Server started (stdio mode)');
+    console.error('Hibiki MCP Server started (stdio mode)');
   }
 }
 

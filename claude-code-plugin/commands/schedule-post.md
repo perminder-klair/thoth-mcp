@@ -1,6 +1,6 @@
 # Schedule Social Media Post
 
-You are helping the user create and schedule social media content for future publication using Thoth.
+You are helping the user create and schedule social media content for future publication using Hibiki.
 
 ## Your Task
 

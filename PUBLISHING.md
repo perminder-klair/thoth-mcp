@@ -1,6 +1,6 @@
 # Publishing Guide
 
-This document outlines the process for building and publishing updates to the Thoth MCP Server.
+This document outlines the process for building and publishing updates to the Hibiki MCP Server.
 
 ## Table of Contents
 
@@ -20,7 +20,7 @@ This document outlines the process for building and publishing updates to the Th
 
 - **Node.js**: v18.0.0 or higher
 - **pnpm**: Package manager (install via `npm install -g pnpm`)
-- **npm account**: Access to publish `@usethoth/mcp-server`
+- **npm account**: Access to publish `@hibiki/mcp-server`
 - **GitHub account**: For MCP Registry authentication
 - **MCP Publisher CLI**: For registry publishing
 
@@ -166,13 +166,13 @@ pnpm build && pnpm publish --access public --no-git-checks
 1. Check on npmjs.com:
 
    ```
-   https://www.npmjs.com/package/@usethoth/mcp-server
+   https://www.npmjs.com/package/@hibiki/mcp-server
    ```
 
 2. Test installation:
 
    ```bash
-   npx @usethoth/mcp-server@latest --help
+   npx @hibiki/mcp-server@latest --help
    ```
 
 ## Publishing to Smithery
@@ -204,15 +204,15 @@ pnpm build && pnpm publish --access public --no-git-checks
        properties:
          apiKey:
            type: string
-           description: Your Thoth API key
+           description: Your Hibiki API key
          baseUrl:
            type: string
-           description: Base URL for the Thoth API
-           default: https://www.usethoth.com
+           description: Base URL for the Hibiki API
+           default: https://www.gethibiki.com
      commandFunction: |-
        (config) => {
-         const args = ['@usethoth/mcp-server', '--api-key', config.apiKey];
-         if (config.baseUrl && config.baseUrl !== 'https://www.usethoth.com') {
+         const args = ['@hibiki/mcp-server', '--api-key', config.apiKey];
+         if (config.baseUrl && config.baseUrl !== 'https://www.gethibiki.com') {
            args.push('--base-url', config.baseUrl);
          }
          return { command: 'npx', args: args };
@@ -234,7 +234,7 @@ pnpm build && pnpm publish --access public --no-git-checks
    a. Visit [smithery.ai](https://smithery.ai/)
    b. Click "Deploy" or "Add Server"
    c. Connect your GitHub account (if not already connected)
-   d. Select the `thoth-mcp` repository
+   d. Select the `hibiki-mcp` repository
    e. Click "Deploy"
 
    Smithery will:
@@ -257,7 +257,7 @@ Once deployed, Smithery can automatically update when you:
 
 1. Check your server page:
    ```
-   https://smithery.ai/server/@usethoth/mcp-server
+   https://smithery.ai/server/@hibiki/mcp-server
    ```
 
 2. Test installation through Smithery's UI
@@ -287,18 +287,18 @@ Ensure `server.json` is current:
 ```json
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
-  "name": "io.github.zeiq-co/thoth-mcp",
-  "description": "MCP server for Thoth with multi-platform AI content generation",
+  "name": "io.github.gethibiki/mcp",
+  "description": "MCP server for Hibiki with multi-platform AI content generation",
   "version": "1.0.X",
   "repository": {
-    "url": "https://github.com/perminder-klair/thoth-mcp",
+    "url": "https://github.com/gethibiki/mcp",
     "source": "github"
   },
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
-      "identifier": "@usethoth/mcp-server",
+      "identifier": "@hibiki/mcp-server",
       "version": "1.0.X",
       "transport": {
         "type": "stdio"
@@ -319,7 +319,7 @@ mcp-publisher publish
 1. Check the registry:
 
    ```
-   https://registry.modelcontextprotocol.io/servers/io.github.zeiq-co/thoth-mcp
+   https://registry.modelcontextprotocol.io/servers/io.github.gethibiki/mcp
    ```
 
 2. View in Claude Desktop's MCP settings (should appear in available servers)
@@ -359,7 +359,7 @@ mcp-publisher publish
 
 # 9. Deploy to Smithery (automatic after push)
 # Smithery will auto-deploy based on smithery.yaml
-# Verify at: https://smithery.ai/server/@usethoth/mcp-server
+# Verify at: https://smithery.ai/server/@hibiki/mcp-server
 
 # 10. Create git tag
 git tag v1.0.X
@@ -378,7 +378,7 @@ git push origin main --tags
 - [ ] Smithery deployment successful
 - [ ] MCP Registry updated
 - [ ] Git tag created and pushed
-- [ ] Test installation: `npx @usethoth/mcp-server@latest --help`
+- [ ] Test installation: `npx @hibiki/mcp-server@latest --help`
 - [ ] Test via Smithery installation
 - [ ] Test in Claude Desktop
 - [ ] Update any related documentation
@@ -388,7 +388,7 @@ git push origin main --tags
 ### Unpublish from npm (within 72 hours)
 
 ```bash
-npm unpublish @usethoth/mcp-server@1.0.X
+npm unpublish @hibiki/mcp-server@1.0.X
 ```
 
 **Warning**: Unpublishing is permanent and can only be done within 72 hours.
@@ -398,7 +398,7 @@ npm unpublish @usethoth/mcp-server@1.0.X
 If past 72 hours, deprecate instead:
 
 ```bash
-npm deprecate @usethoth/mcp-server@1.0.X "This version has critical bugs. Use @latest instead."
+npm deprecate @hibiki/mcp-server@1.0.X "This version has critical bugs. Use @latest instead."
 ```
 
 ### Revert in MCP Registry
@@ -452,9 +452,9 @@ mcp-publisher login github
 
 #### 4. Package Name Conflict
 
-**Error**: `404 Not Found - PUT https://registry.npmjs.org/@usethoth%2fmcp-server`
+**Error**: `404 Not Found - PUT https://registry.npmjs.org/@hibiki%2fmcp-server`
 
-**Solution**: Ensure you have permission to publish to the `@usethoth` scope.
+**Solution**: Ensure you have permission to publish to the `@hibiki` scope.
 
 #### 5. MCP Registry Namespace Permission Denied
 
@@ -517,7 +517,7 @@ npx @modelcontextprotocol/inspector pnpm start -- --api-key YOUR_API_KEY
 
 - **npm issues**: <https://docs.npmjs.com/>
 - **MCP Registry**: <https://github.com/modelcontextprotocol/registry/issues>
-- **Project issues**: <https://github.com/perminder-klair/thoth-mcp/issues>
+- **Project issues**: <https://github.com/gethibiki/mcp/issues>
 
 ## Security Notes
 

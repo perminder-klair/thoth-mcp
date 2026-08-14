@@ -1,14 +1,14 @@
 {
-  "name": "thoth",
+  "name": "hibiki",
   "version": "1.0.0",
-  "description": "Social media content creation plugin powered by Thoth. Create, schedule, and manage multi-platform posts with AI-enhanced content and brand consistency.",
+  "description": "Social media content creation plugin powered by Hibiki. Create, schedule, and manage multi-platform posts with AI-enhanced content and brand consistency.",
   "author": {
-    "name": "Thoth Team",
+    "name": "Hibiki Team",
     "email": "[email protected]",
-    "url": "https://www.usethoth.com"
+    "url": "https://www.gethibiki.com"
   },
-  "homepage": "https://www.usethoth.com",
-  "repository": "https://github.com/perminder-klair/thoth-mcp",
+  "homepage": "https://www.gethibiki.com",
+  "repository": "https://github.com/gethibiki/mcp",
   "license": "MIT",
   "keywords": [
     "social-media",

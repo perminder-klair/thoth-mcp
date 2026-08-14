@@ -1,7 +1,7 @@
 import { z } from 'zod';
 
 /**
- * Platform types supported by Thoth
+ * Platform types supported by Hibiki
  */
 export const platformSchema = z.enum([
   'twitter',
