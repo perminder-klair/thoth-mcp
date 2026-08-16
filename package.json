@@ -43,21 +43,20 @@
     "url": "https://github.com/gethibiki/mcp/issues"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.18.0",
+    "@modelcontextprotocol/sdk": "^1.20.1",
     "cors": "^2.8.5",
     "express": "^5.1.0",
-    "zod": "^4.1.8"
+    "zod": "^4.1.12"
   },
   "devDependencies": {
-    "@eslint/js": "^9.37.0",
+    "@eslint/js": "^9.38.0",
     "@types/cors": "^2.8.19",
-    "@types/eslint__js": "^9.14.0",
     "@types/express": "^5.0.3",
-    "@types/node": "^24.3.3",
+    "@types/node": "^24.9.1",
     "@vitest/ui": "^3.2.4",
-    "eslint": "^9.37.0",
-    "typescript": "^5.9.2",
-    "typescript-eslint": "^8.46.0",
+    "eslint": "^9.38.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.2",
     "vitest": "^3.2.4"
   },
   "engines": {

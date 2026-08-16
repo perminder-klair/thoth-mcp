@@ -513,7 +513,9 @@ async function main(): Promise<void> {
 
         // Clean up transport when response closes
         res.on('close', () => {
-          transport.close();
+          void transport.close().catch((error) => {
+            console.error('Error closing transport:', error);
+          });
         });
 
         // Connect and handle the request
